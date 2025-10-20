@@ -1,0 +1,56 @@
+name: optical_calculator
+description: "Tiger Net — Fiber Laser Optical Power Split Calculator."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- UI & Utility Packages ---
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+  flutter_native_splash: ^2.4.1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1   # ✅ Added here (belongs in dev_dependencies)
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.jpeg   # ✅ Use a single consistent path
+
+# ===================================================
+# ✅ Native Splash Configuration (Android 12+ Ready)
+# ===================================================
+flutter_native_splash:
+  android: true
+  ios: true
+  web: false
+
+  color: "#ffffff"                       # Background color
+  image: assets/logo.jpeg    # Same logo for splash
+
+  android_12:
+    image: assets/logo.jpeg  # Required separately for Android 12+
+    color: "#ffffff"
+
+# ===================================================
+# ✅ App Icon Configuration (Launcher Icons)
+# ===================================================
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.jpeg"
+  min_sdk_android: 21                    # Android minSdkVersion
+  adaptive_icon_background: "#E8F5E9"    # Background for Android adaptive icons
+  adaptive_icon_foreground: "assets/logo.jpeg"
